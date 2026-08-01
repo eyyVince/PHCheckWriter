@@ -1,0 +1,6 @@
+Timestamp,Bank,Check No.,Date,Payee,Amount,Amount in Words,Memo
+2026-07-27T11:06:06,Generic (calibrate me),10000780,07-27-2026,REALFLOORING CORP.,5000000.00,Five Million Pesos Only,
+2026-07-30T09:58:46,Generic (calibrate me),10000780,07-30-2026,HIHOME,500000.00,Five Hundred Thousand Pesos Only,
+2026-07-30T10:02:27,Generic (calibrate me),,07-30-2026,HIHOME,500000.00,Five Hundred Thousand Pesos Only,
+2026-07-30T13:40:25,Generic (calibrate me),10000780,07-30-2026,HIHOME,5000000.00,Five Million Pesos Only,
+2026-07-30T13:41:12,Generic (calibrate me),10000780,07-30-2026,HIHOME,5000000.00,Five Million Pesos Only,

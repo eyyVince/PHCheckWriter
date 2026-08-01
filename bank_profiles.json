@@ -1,0 +1,12 @@
+{
+  "Generic (calibrate me)": {
+    "page_width_in": 8.0,
+    "page_height_in": 3.5,
+    "date": { "x": 6.3, "y": 0.45, "font_size": 10 },
+    "payee": { "x": 0.9, "y": 1.05, "font_size": 11 },
+    "amount_numeric": { "x": 6.9, "y": 1.05, "font_size": 11 },
+    "amount_words_line1": { "x": 0.6, "y": 1.4, "font_size": 10, "max_chars": 78 },
+    "amount_words_line2": { "x": 0.6, "y": 1.65, "font_size": 10, "max_chars": 78 },
+    "memo": { "x": 0.6, "y": 2.85, "font_size": 9 }
+  }
+}
